@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MiniRedis.Tests/MiniRedis.Tests.csproj" />
+  <Project Path="MiniRedis/MiniRedis.csproj" />
+</Solution>
